@@ -1,7 +1,7 @@
-# Slack to Jira
+# Next Slack Jira
 
-![GitHub repo size](https://img.shields.io/github/repo-size/lucasgfabris/slack-2-jira?style=for-the-badge)
-![GitHub language count](https://img.shields.io/github/languages/count/lucasgfabris/slack-2-jira?style=for-the-badge)
+![GitHub repo size](https://img.shields.io/github/repo-size/lucasgfabris/next-slack-jira?style=for-the-badge)
+![GitHub language count](https://img.shields.io/github/languages/count/lucasgfabris/next-slack-jira?style=for-the-badge)
 
 > Integracao entre Slack e Jira para criar tickets atraves do comando /criar-ticket. Abre um modal interativo para preencher os dados e cria automaticamente o ticket no Jira.
 
@@ -18,11 +18,11 @@ Antes de comecar, verifique se voce atendeu aos seguintes requisitos:
 
 ## Instalando
 
-Para instalar o Slack to Jira, siga estas etapas:
+Para instalar o Next Slack Jira, siga estas etapas:
 
 ```bash
-git clone https://github.com/lucasgfabris/slack-2-jira.git
-cd slack-2-jira
+git clone https://github.com/lucasgfabris/next-slack-jira.git
+cd next-slack-jira
 npm install
 cp env.example .env.local
 ```
@@ -59,7 +59,7 @@ JIRA_ASSIGNEE_EMAIL=assignee@domain.com
 
 ## Usando
 
-Para usar o Slack to Jira, siga estas etapas:
+Para usar o Next Slack Jira, siga estas etapas:
 
 ### Desenvolvimento
 
@@ -109,7 +109,7 @@ npm start
 
 | Categoria | Tecnologias |
 |-----------|-------------|
-| Framework | Next.js 14 |
+| Framework | Next.js 15 |
 | Linguagem | TypeScript |
 | APIs | Slack Web API, Jira REST API v3 |
 | HTTP | Axios |
@@ -144,7 +144,7 @@ src/
 
 ## Contribuindo
 
-Para contribuir com Slack to Jira, siga estas etapas:
+Para contribuir com Next Slack Jira, siga estas etapas:
 
 1. Bifurque este repositorio.
 2. Crie um branch: `git checkout -b <nome_branch>`.

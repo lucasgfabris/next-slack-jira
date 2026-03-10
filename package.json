@@ -1,5 +1,5 @@
 {
-  "name": "slack-2-jira",
+  "name": "next-slack-jira",
   "version": "1.0.0",
   "description": "Backend para integração Slack-Jira",
   "private": true,
